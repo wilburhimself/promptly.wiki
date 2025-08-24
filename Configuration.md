@@ -1,5 +1,3 @@
-## Configuration
-
 ### Custom Prompts Path
 
 ```ruby
